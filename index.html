@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasun Electricals | Professional Electrical Services</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',
+                            primary: '#1d4ed8', // Royal Blue
+                            accent: '#f59e0b',  // Amber/Yellow for electrical vibe
+                            light: '#f8fafc'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles */
+        .hero-pattern {
+            background-color: #0f172a;
+            background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.1) translateY(-5px);
+            color: #f59e0b;
+        }
+
+        .service-icon {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-700 bg-brand-light antialiased">
+
+    <!-- Navigation Header -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-brand-dark/95 backdrop-blur-sm shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#home" class="font-heading text-2xl font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-bolt text-brand-accent"></i>
+                        <span>Dasun<span class="text-brand-accent">Electricals</span></span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-200 hover:text-brand-accent font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-gray-200 hover:text-brand-accent font-medium transition-colors">About Us</a>
+                    <a href="#services" class="text-gray-200 hover:text-brand-accent font-medium transition-colors">Services</a>
+                    <a href="#contact" class="text-gray-200 hover:text-brand-accent font-medium transition-colors">Contact</a>
+                </nav>
+
+                <!-- Call to Action Button (Desktop) -->
+                <div class="hidden md:flex">
+                    <a href="#contact" class="bg-brand-accent hover:bg-yellow-400 text-brand-dark font-semibold px-6 py-2.5 rounded-full transition-all transform hover:scale-105 shadow-md">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-200 hover:text-white focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-brand-dark border-t border-gray-800">
+            <div class="px-2 pt-2 pb-4 space-y-1 sm:px-3">
+                <a href="#home" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:text-brand-accent hover:bg-gray-800">Home</a>
+                <a href="#about" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:text-brand-accent hover:bg-gray-800">About Us</a>
+                <a href="#services" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:text-brand-accent hover:bg-gray-800">Services</a>
+                <a href="#contact" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-200 hover:text-brand-accent hover:bg-gray-800">Contact</a>
+                <a href="#contact" class="block w-full text-center mt-4 bg-brand-accent text-brand-dark font-bold px-4 py-3 rounded-md">Get a Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="text-center md:text-left max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-accent/20 text-brand-accent border border-brand-accent/30 mb-6">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span class="text-sm font-semibold tracking-wide uppercase">Powering Excellence</span>
+                </div>
+                <h1 class="text-4xl tracking-tight font-heading font-extrabold text-white sm:text-5xl md:text-6xl lg:text-7xl mb-6">
+                    Safety, Precision & <br>
+                    <span class="text-brand-accent">Reliable Power.</span>
+                </h1>
+                <p class="mt-4 text-xl text-gray-300 md:max-w-2xl font-light leading-relaxed mb-10">
+                    Your trusted experts for event lighting setups, professional building wiring, and advanced CCTV security installations. We bring light and safety to your spaces.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#services" class="bg-brand-accent hover:bg-yellow-400 text-brand-dark font-bold px-8 py-4 rounded-full text-lg transition-all shadow-[0_0_15px_rgba(245,158,11,0.4)] hover:shadow-[0_0_25px_rgba(245,158,11,0.6)]">
+                        Explore Our Services
+                    </a>
+                    <a href="#contact" class="bg-transparent hover:bg-white/10 text-white border-2 border-white font-bold px-8 py-4 rounded-full text-lg transition-all">
+                        Contact Us Today
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                <!-- Text Content -->
+                <div class="mb-12 lg:mb-0">
+                    <h2 class="text-brand-primary font-bold tracking-wide uppercase text-sm mb-2">About Us</h2>
+                    <h3 class="text-3xl font-heading font-bold text-gray-900 sm:text-4xl mb-6">Dedicated to Quality Electrical Solutions.</h3>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        At Dasun Electricals, we pride ourselves on delivering top-tier electrical contracting services. With years of hands-on experience, we understand the critical importance of safety, efficiency, and modern technology.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Whether it's bringing your events to life with spectacular lighting, wiring a completely new commercial building, or securing your property with state-of-the-art CCTV cameras, our team handles every project with unwavering professionalism and technical expertise.
+                    </p>
+                      <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                          We provide you with a fast, reliable and high-quality service, backed by the expertise of an experienced electrician with over 23 years of experience in the field, holding an NVQ level 4 certificate.
+                      </p>
+
+                    
+                    <!-- Stats/Features -->
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-brand-primary">
+                                <i class="fa-solid fa-shield-halved text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-gray-900 font-bold">Safety First</h4>
+                                <p class="text-sm text-gray-500">Strict adherence to standards.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-100 flex items-center justify-center text-brand-accent">
+                                <i class="fa-solid fa-clock text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-gray-900 font-bold">On-Time</h4>
+                                <p class="text-sm text-gray-500">Punctual project delivery.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image Grid -->
+                <div class="grid grid-cols-2 gap-4 relative">
+                    <!-- Decorative element -->
+                    <div class="absolute -top-4 -right-4 w-24 h-24 bg-brand-accent rounded-full opacity-20 z-0"></div>
+                    <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-brand-primary rounded-full opacity-10 z-0"></div>
+                    
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.xELJ6VyVq1ewOHUQEspjVwHaEJ?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="CCTV Camera Installation" class="w-full h-64 object-cover rounded-2xl shadow-lg relative z-10 mt-8">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.EZdprzSgje-TM-9S0hn9LAHaHa?cb=thfvnext&pid=ImgDet&w=193&h=193&c=7&dpr=1.5&o=7&rm=3" alt="Electrical Work" class="w-full h-64 object-cover rounded-2xl shadow-lg relative z-10">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-brand-primary font-bold tracking-wide uppercase text-sm mb-2">Our Expertise</h2>
+                <h3 class="text-3xl font-heading font-bold text-gray-900 sm:text-4xl mb-4">Comprehensive Services for Your Needs</h3>
+                <p class="text-lg text-gray-600">We offer specialized electrical services for residential, commercial, and event applications.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Service 1: Event Lighting -->
+                <div class="service-card bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl border border-gray-100 flex flex-col h-full">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="Event Lighting" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <div class="w-14 h-14 rounded-xl bg-brand-dark flex items-center justify-center -mt-14 relative z-10 shadow-lg mb-6 border-4 border-white">
+                            <i class="fa-solid fa-lightbulb text-2xl text-brand-accent service-icon"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3 font-heading">Event Lighting setups</h4>
+                        <p class="text-gray-600 mb-4 flex-grow">Transform your events with our spectacular lighting solutions. From intimate weddings to large corporate gatherings and concerts, we provide design, rigging, and operation of dynamic lighting systems.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 font-medium">
+                            <li><i class="fa-solid fa-check text-brand-primary mr-2"></i> Stage & Ambience Lighting</li>
+                            <li><i class="fa-solid fa-check text-brand-primary mr-2"></i> Generator & Power Setup</li>
+                            <li><i class="fa-solid fa-check text-brand-primary mr-2"></i> Safe Temporary Wiring</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 2: Building Wiring -->
+                <div class="service-card bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl border border-gray-100 flex flex-col h-full">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Building Wiring" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <div class="w-14 h-14 rounded-xl bg-brand-dark flex items-center justify-center -mt-14 relative z-10 shadow-lg mb-6 border-4 border-white">
+                            <i class="fa-solid fa-plug-circle-bolt text-2xl text-brand-accent service-icon"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3 font-heading">Wiring & Repairs</h4>
+                        <p class="text-gray-600 mb-4 flex-grow">Expert single and three-phase building wiring. We handle complete new builds, renovations, fault finding, and critical repairs to keep your power flowing safely and efficiently.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 font-medium">
+                            <li><i class="fa-solid fa-check text-brand-primary mr-2"></i> Single & Three-Phase Systems</li>
+                            <li><i class="fa-solid fa-check text-brand-primary mr-2"></i> Panel Board Upgrades</li>
+                            <li><i class="fa-solid fa-check text-brand-primary mr-2"></i> 24/7 Fault Diagnostics</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 3: CCTV -->
+                <div class="service-card bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl border border-gray-100 flex flex-col h-full">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=800&q=80" alt="CCTV Installation" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <div class="w-14 h-14 rounded-xl bg-brand-dark flex items-center justify-center -mt-14 relative z-10 shadow-lg mb-6 border-4 border-white">
+                            <i class="fa-solid fa-video text-2xl text-brand-accent service-icon"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3 font-heading">CCTV Camera Installation</h4>
+                        <p class="text-gray-600 mb-4 flex-grow">Protect what matters most with our professional security camera installations. We design and install comprehensive surveillance systems for homes and businesses.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 font-medium">
+                            <li><i class="fa-solid fa-check text-brand-primary mr-2"></i> HD & IP Camera Systems</li>
+                            <li><i class="fa-solid fa-check text-brand-primary mr-2"></i> Remote Mobile Viewing</li>
+                            <li><i class="fa-solid fa-check text-brand-primary mr-2"></i> DVR/NVR Configuration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action (Banner) -->
+    <section class="bg-brand-primary py-16 relative overflow-hidden">
+        <!-- Abstract Shapes -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full border-4 border-white/10"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full border-4 border-white/10"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-6">Need an Electrician Right Away?</h2>
+            <p class="text-blue-100 text-lg mb-8">Whether it's an emergency repair or planning a new project, our team is ready to deliver fast and reliable solutions.</p>
+            <a href="tel:+94123456789" class="inline-flex items-center justify-center gap-3 bg-white text-brand-primary font-bold px-8 py-4 rounded-full text-xl hover:bg-gray-100 transition-colors shadow-xl">
+                <i class="fa-solid fa-phone-volume"></i>
+                Call Us: +94 710602753            </a>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="bg-brand-dark text-gray-300 pt-20 pb-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                
+                <!-- Brand Info -->
+                <div class="lg:col-span-1">
+                    <a href="#home" class="font-heading text-2xl font-bold text-white flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-bolt text-brand-accent"></i>
+                        <span>Dasun<span class="text-brand-accent">Electricals</span></span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Your trusted partner for all types of event lighting, single and three-phase building wiring, repairs, and professional CCTV installations.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-accent hover:text-brand-dark transition-all">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-accent hover:text-brand-dark transition-all">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-accent hover:text-brand-dark transition-all">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6 font-heading">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="hover:text-brand-accent transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Home</a></li>
+                        <li><a href="#about" class="hover:text-brand-accent transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> About Us</a></li>
+                        <li><a href="#services" class="hover:text-brand-accent transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Services</a></li>
+                        <li><a href="#contact" class="hover:text-brand-accent transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Links -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6 font-heading">Our Services</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Event Lighting</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Single Phase Wiring</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Three Phase Wiring</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Fault Finding & Repairs</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> CCTV Installation</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6 font-heading">Contact Info</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-4">
+                            <i class="fa-solid fa-location-dot mt-1 text-brand-accent"></i>
+                            <span class="text-gray-400">315/3kumbaloluwa,<br>veyangoda, Sri Lanka</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <i class="fa-solid fa-phone text-brand-accent"></i>
+                            <a href="tel:+94123456789" class="text-gray-400 hover:text-white transition-colors">+94 710602753</a>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <i class="fa-solid fa-envelope text-brand-accent"></i>
+                            <a href="mailto:disaweerakko72@gmail.com" class="text-gray-400 hover:text-white transition-colors break-all">disaweerakko72@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-gray-500">
+                    &copy; <span id="year"></span> Dasun Electricals. All rights reserved.
+                </p>
+                <p class="text-sm text-gray-500">
+                    Designed for Excellence in Power & Safety
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        const icon = btn.querySelector('i');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            if(menu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            });
+        });
+
+        // Navbar Scroll Effect (Optional enhancement since we made it fixed dark/glassmorphism)
+        // If you want it to become completely solid on scroll:
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-brand-dark', 'shadow-xl');
+                nav.classList.remove('bg-brand-dark/95', 'backdrop-blur-sm');
+            } else {
+                nav.classList.add('bg-brand-dark/95', 'backdrop-blur-sm');
+                nav.classList.remove('bg-brand-dark', 'shadow-xl');
+            }
+        });
+    </script>
+</body>
+</html>
